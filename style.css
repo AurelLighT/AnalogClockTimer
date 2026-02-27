@@ -1,0 +1,112 @@
+body {
+    background-color: #1a1a1a;
+    color: white;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    text-align: center;
+}
+
+.clock {
+    width: 300px;
+    height: 300px;
+    border: 10px solid #fff;
+    border-radius: 50%;
+    position: relative;
+    margin: 20px auto;
+    background: radial-gradient(#333, #000);
+}
+
+.dot {
+    width: 12px;
+    height: 12px;
+    background-color: #ff0000;
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+}
+
+.hand {
+    position: absolute;
+    bottom: 50%;
+    left: 50%;
+    transform-origin: bottom;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    transition: transform 0.5s cubic-bezier(0.4, 2.3, 0.3, 1);
+}
+
+.hour {
+    width: 6px;
+    height: 60px;
+    background-color: white;
+    z-index: 3;
+}
+
+.minute {
+    width: 4px;
+    height: 90px;
+    background-color: #ccc;
+    z-index: 2;
+}
+
+.second {
+    width: 2px;
+    height: 120px;
+    background-color: #ff0000;
+    z-index: 1;
+}
+
+.number {
+    position: absolute;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.n12 { top: 10px; left: 50%; transform: translateX(-50%); }
+.n3  { right: 10px; top: 50%; transform: translateY(-50%); }
+.n6  { bottom: 10px; left: 50%; transform: translateX(-50%); }
+.n9  { left: 10px; top: 50%; transform: translateY(-50%); }
+
+.controls {
+    margin-top: 20px;
+}
+
+input {
+    width: 60px;
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    text-align: center;
+    font-size: 16px;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    background-color: #ff0000;
+    color: white;
+    margin-left: 5px;
+}
+
+button:hover {
+    background-color: #cc0000;
+}
+
+#status {
+    margin-top: 15px;
+    font-style: italic;
+    color: #aaa;
+}

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analog Clock Timer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Analog Timer</h1>
+        
+        <div class="clock">
+            <div class="dot"></div>
+            <div class="hand hour" id="hour"></div>
+            <div class="hand minute" id="minute"></div>
+            <div class="hand second" id="second"></div>
+            
+            <div class="number n12">12</div>
+            <div class="number n3">3</div>
+            <div class="number n6">6</div>
+            <div class="number n9">9</div>
+        </div>
+
+        <div class="controls">
+            <input type="number" id="minutesInput" placeholder="Min" min="0" max="59">
+            <input type="number" id="secondsInput" placeholder="Sec" min="0" max="59">
+            <button id="startBtn">Start Timer</button>
+            <button id="stopBtn">Reset</button>
+        </div>
+
+        <div id="status">Set a time and click Start</div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
